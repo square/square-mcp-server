@@ -3,7 +3,6 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
-    '.github/workflows/dco-cla.yml': []
     '.github/workflows/node.js.yml':
         - 'actions/checkout@v4.4.0'
         - 'actions/setup-node@v4.4.0'
