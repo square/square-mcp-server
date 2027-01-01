@@ -104,6 +104,21 @@ This approach allows you to authenticate directly with your Square account crede
 }
 ```
 
+### Agent Foundation (a13n) Integration
+
+Square is included as a built-in remote MCP preset (OAuth) in [Agent Foundation (a13n)](https://a13n.dev/integrations/#square), or import this Harness UI MCP server definition:
+
+```yaml
+schema_version: "2"
+kind: mcp_server
+id: mcp-square
+name: Square
+transport:
+  url: https://mcp.squareup.com/sse
+  oauth:
+    registration: dcr
+```
+
 ## Tool Reference
 
 The Square MCP Server provides a streamlined set of tools for interacting with Square APIs:
